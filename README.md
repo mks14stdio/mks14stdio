@@ -37,4 +37,4 @@ Room · SQLDelight · DataStore · Retrofit · REST
 ## Контакты
 
 [![Email](https://img.shields.io/badge/Email-denissova6@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:denissova6@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-@USERNAME-26A5E4?logo=telegram&logoColor=white)](https://t.me/mks14s)
+[![Telegram](https://img.shields.io/badge/Telegram-@mks14s-26A5E4?logo=telegram&logoColor=white)](https://t.me/mks14s)
